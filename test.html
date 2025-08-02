@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Feedback Form</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+            background-color: #f4f4f4;
+        }
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <form action="https://docs.google.com/forms/d/e/YOUR_GOOGLE_FORM_ID/formResponse" method="POST" target="_self">
+        <h2>Faculty Feedback Form</h2>
+
+        <label for="name">Your Name:</label>
+        <input type="text" name="entry.1234567890" id="name" required>
+
+        <label for="department">Department:</label>
+        <input type="text" name="entry.2345678901" id="department" required>
+
+        <label for="faculty">Faculty Name:</label>
+        <input type="text" name="entry.3456789012" id="faculty" required>
+
+        <label for="rating">Rating (1 = Poor, 5 = Excellent):</label>
+        <select name="entry.4567890123" id="rating" required>
+            <option value="">Choose</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+
+        <label for="comments">Additional Comments:</label>
+        <textarea name="entry.5678901234" id="comments" rows="5"></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</body>
+</html>
